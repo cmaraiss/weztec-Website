@@ -1,0 +1,1279 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Global Styles */
+body {
+    font-family: 'Inter';
+    line-height: 1.6;
+    color:rgba(29, 40, 64, 1);
+    
+}
+
+/* Background Image Styling */
+.background-image {
+    background: url('viktor-kiryanov-lAcYPEiau0U-unsplash.jpg') no-repeat center center;
+    background-size: cover;
+    height: 100vh; /* Full viewport height */
+    position: relative;
+    z-index: -1;
+}
+.background-image1 {
+    background: url('About.jpeg') no-repeat center center;
+    background-size: cover;
+    height: 100vh; /* Full viewport height */
+    position: relative;
+    z-index: -1;
+    
+}
+
+.background-image5 {
+    background: url('BG1.jpeg') no-repeat center center;
+    background-size: cover;
+    height: 100vh; /* Full viewport height */
+    position: relative;
+    z-index: -1;
+}
+
+.background-image3 {
+        background: url('Industries.jpg') no-repeat center center;
+        background-size: cover;
+        height: 100vh; /* Full viewport height */
+        position: relative;
+        z-index: -1;
+    
+}
+
+.background-image4 {
+    background: url('services.jpeg') no-repeat center center;
+    background-size: cover;
+    height: 100vh; /* Full viewport height */
+    position: relative;
+    z-index: -1;
+
+}
+.background-title2 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.60);
+}
+.background-title2 h1 {
+    font-size: 5rem;
+    font-weight: bold;
+    color:white;
+
+}
+
+
+
+
+.background-image3 {
+    background: url('isis-franca-hsPFuudRg5I-unsplash.jpg') no-repeat center center;
+    background-size: cover;
+    height: 100vh; /* Full viewport height */
+    position: relative;
+    z-index: -1;
+    
+}
+
+.background-title3 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.60);
+}
+.background-title1 h3 {
+    font-size: 5rem;
+    font-weight: bold;
+    color:white;
+
+}
+
+
+
+
+
+
+
+
+
+
+/* Title Overlay on Background Image */
+.background-title {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+/* Title Overlay on Background Image */
+.background-title1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.65);
+}
+.background-title h1 {
+    font-size: 5rem;
+    font-weight: bold;
+    color:white;
+}
+
+.background-title1 h1 {
+    font-size: 5rem;
+    font-weight: bold;
+    color:white;
+    background-color: rgba(0, 0, 0, 0.15);
+}
+/* Fade-in Animation */
+@keyframes fade-in {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Apply Fade-in Animation to the Background Title Heading */
+.background-title h1 {
+    animation: fade-in 3s ease forwards;
+}
+
+.subtitle {
+    position: absolute;
+    top: 120px;
+    right: 20px;
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: white;
+    animation: slide-in-right 2.5s ease forwards;
+}
+
+/* Fixed Header Styling */
+header {
+    background: linear-gradient(180deg, rgba(70, 56, 74, 1),rgba(70, 56, 74, 0.9), rgba(70, 56, 74, 0.80),rgba(70, 56, 74, 0.70),rgba(70, 56, 74, 0.60), rgba(90, 70, 74, 0.1));
+    backdrop-filter:blur(10px);
+    color: rgba(255, 102, 68, 1);
+    padding: 1rem 0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.header-container {
+    display: flex;
+    justify-content: flex-start; /* Align items to the start (left) */
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 2rem;
+    
+}
+
+/* Adjust Logo Container */
+.logo-container {
+    margin-right: auto; /* Pushes the navigation to the right */
+}
+
+.logo {
+    height: 65px;
+}
+
+/* Navigation Styles */
+.nav-menu ul {
+    display: flex;
+    list-style: none;
+}
+
+.nav-menu ul li {
+    margin: 0 1rem;
+}
+
+.nav-menu ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+.nav-menu ul li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: rgba(255, 102, 68, 1);
+    transition: width 0.9s ease;
+}
+
+.nav-menu ul li a:hover::after {
+    width: 100%;
+}
+
+/* Hamburger Menu Button */
+.menu-toggle {
+    display: none;
+    font-size: 1.5rem;
+    
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+}
+
+/* Dropdown Menu */
+.nav-menu ul li.dropdown {
+    position: relative;
+}
+
+.nav-menu ul li .dropdown-menu {
+    display: none; /* Hidden by default */
+    position: absolute;
+    top: 100%; /* Position below the parent menu item */
+    left: 0;
+    background-color: rgba(70, 56, 74, 0.95);
+    padding: 1rem 0;
+    list-style: none;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.nav-menu ul li .dropdown-menu li {
+    margin: 0;
+    padding: 0.5rem 2rem;
+}
+
+.nav-menu ul li .dropdown-menu li a {
+    color: white;
+    text-decoration: none;
+    font-weight: normal;
+    display: block;
+    transition: background-color 0.3s ease;
+}
+
+.nav-menu ul li .dropdown-menu li a:hover {
+    background-color: rgba(255, 102, 68, 0.8);
+}
+
+/* Show Dropdown on Hover */
+.nav-menu ul li.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+
+/* About Us Section Styling */
+#about-us {
+    padding: 4rem 0;
+    max-width: 90%;
+    margin: auto;
+    position: relative;
+}
+
+#about-us .content-container {
+    display: flex;
+    align-items: flex-start; /* Align items to the top */
+    max-width: 1400px;
+    margin: auto;
+    gap: 2rem;
+    position: relative;
+}
+
+/* Orange Rectangle Decoration */
+#about-us .content-container::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 139px; /* Offset from the container */
+    width: 20px;
+    height: 96%;
+    background-color: rgba(255, 102, 68); /* Orange with transparency */
+}
+
+/* Text Content Styling */
+#about-us .text-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    position: relative;
+}
+
+#about-us .text-content h2 {
+    font-size: 2rem;
+    color: #004080;
+    margin: 0;
+}
+
+@keyframes slide-in-left {
+    from {
+        opacity: 0;
+        transform: translateX(-100%);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Apply the Slide-in Animation to the About Us Heading */
+#about-us .text-content h2 {
+    animation: slide-in-left 1.5s ease forwards;
+}
+
+/* Animated Line Styling */
+.animated-line {
+    width: 0;
+    height: 4px;
+    background-color: rgba(255, 102, 68, 1);
+    margin-top: 0.5rem;
+    transform-origin: left;
+    animation: slide-in 4s ease forwards;
+}
+
+@keyframes slide-in {
+    from {
+        width: 0;
+    }
+    to {
+        width: 100%;
+    }
+}
+
+#about-us .subtitle {
+    position: absolute;
+    top: 2rem;
+    right: 0;
+    font-size: 1.2rem;
+    font-weight: 300;
+    color: rgba(255, 102, 68, 1);
+}
+
+#about-us .text-content p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: rgba(29, 40, 64, 1);
+    margin-top: 1rem;
+}
+
+/* Image Content Styling */
+#about-us .image-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+
+@keyframes slide-in-right {
+    from {
+        opacity: 0;
+        transform: translateX(100%);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+#about-us .image-content img {
+    max-width: 100%;
+    height: auto;
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.2); /* Shadow below the image */
+    animation: slide-in-right 2.5s ease forwards;
+}
+
+
+
+  
+/* Main container for the two-column layout */
+.two-column-section {
+    display: flex;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    padding: 20px; /* Padding around the whole section */
+    box-sizing: border-box; /* Ensures padding is included in the element's total width and height */
+    flex-wrap: wrap; /* Allows wrapping of content on smaller screens */
+  }
+  
+  /* Right column (formerly left column) */
+  .right-column {
+    flex: 1;
+    background-color:rgba(29, 40, 64, 1);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px; /* Padding inside the right column */
+    text-align: center;
+  }
+  
+  /* Paragraph inside the right column */
+  .right-column .text {
+    font-size: 1.2rem;
+    line-height: 1.5;
+    max-width: 80%;
+  }
+  
+  /* Left column (formerly right column) */
+  .left-column {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px; /* Padding inside the left column */
+  }
+  
+  /* Container for the image and heading */
+  .image-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  
+  /* Container for both heading and subheading with border */
+  .text-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    border: 2px solid white; /* White border around both heading and subheading */
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.4); /* Semi-transparent background for readability */
+    z-index: 1; /* Ensure it's on top of the image */
+  }
+  
+  /* Heading over the image */
+  .image-heading {
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 0;
+  }
+  
+  /* Subheading under the heading */
+  .subheading {
+    color: white;
+    font-size: 1.2rem;
+    font-weight: normal;
+    margin: 0;
+  }
+  
+  /* Image in the left column with an orange filter */
+  .image-right {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+   
+  }
+
+  .image-right1 {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.7) sepia(1) saturate(4) hue-rotate(-40deg);
+  }
+  /* Initial state: element off-screen */
+.text {
+    position: relative;
+    left: -100%;
+    animation: slideIn 1s forwards;
+  }
+  
+  /* Define the slideIn animation */
+  @keyframes slideIn {
+    from {
+      left: -100%; /* Starts off-screen to the left */
+    }
+    to {
+      left: 0; /* Ends in its normal position */
+    }
+  }
+  
+  
+  /* Media Queries for mobile responsiveness */
+  @media (max-width: 768px) {
+    /* Stack columns vertically on smaller screens */
+    .two-column-section {
+      flex-direction: column;
+      height: auto; /* Let the height adjust based on content */
+    }
+  
+    /* Adjust text size in the right column */
+    .right-column .text {
+      font-size: 1rem;
+      padding: 10px;
+    }
+  
+    /* Make the heading smaller on mobile */
+    .image-heading {
+      font-size: 1.5rem;
+    }
+  
+    /* Adjust subheading size */
+    .subheading {
+      font-size: 1rem;
+    }
+  
+/* Initial state: invisible */
+.image-right {
+    opacity: 0;
+    animation: fadeIn 3s forwards; /* Adjust the duration (2s) as needed */
+  }
+  
+  /* Initial state: invisible */
+.image-right1 {
+    opacity: 0;
+    animation: fadeIn 3s forwards; /* Adjust the duration (2s) as needed */
+  }
+  /* Define the fadeIn animation */
+  @keyframes fadeIn {
+    from {
+      opacity: 0; /* Starts fully transparent */
+    }
+    to {
+      opacity: 1; /* Ends fully opaque */
+    }
+  }
+  
+  
+    /* Move the image above the text in mobile view */
+    .left-column {
+      order: -1; /* Moves the left column (image) above the right column (text) */
+    }
+  }
+  
+  @media (max-width: 480px) {
+    /* Further adjustments for very small screens */
+    .right-column .text {
+      font-size: 0.9rem;
+    }
+  
+    .image-heading {
+      font-size: 1.2rem;
+    }
+  
+    .subheading {
+      font-size: 0.9rem;
+    }
+  
+    .image-right1 {
+      height: 100%; /* Make the image shorter for very small screens */
+    }
+  }
+  
+  /* Centering the content */
+.about-us-section {
+    text-align: center;  /* Centers the text */
+    margin-top: -10px;  /* Moves the section up by 20px (adjust as necessary) */
+    padding-top: 0;  
+    padding-bottom: 10px;   /* Removes any top padding */
+    max-width: 800px; 
+    background-color:rgba(29, 40, 64, 0.2);
+  }
+  
+  .about-us-section .heading {
+    font-size: 2rem;
+    color:rgba(255, 102, 68, 1); 
+
+    font-weight: bold;   /* Makes the heading bold */
+    
+    margin-bottom: 20px; /* Adds space below the heading */
+  }
+  
+  .about-us-section .text {
+    font-size: 1.2em;     /* Size of the paragraph text */
+    line-height: 1.6;     /* Increases line spacing */
+    color: rgba(29, 40, 64, 1);          /* Lighter text color */
+    margin-bottom: 30px;  /* Adds space below the paragraph */
+    max-width: 700px;     /* Maximum width for the paragraph */
+    margin-left: auto;
+    margin-right: auto;   /* Centers the paragraph */
+  }
+  
+
+
+/* Main Content Sections */
+main {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' version='1.1' xmlns:xlink='http://www.w3.org/1999/xlink' xmlns:svgjs='http://svgjs.dev/svgjs' width='1440' height='560' preserveAspectRatio='none' viewBox='0 0 1440 560'%3e%3cg clip-path='url(%26quot%3b%23SvgjsClipPath1204%26quot%3b)' fill='none'%3e%3crect width='1440' height='560' x='0' y='0' fill='rgba(255%2c 255%2c 255%2c 1)'%3e%3c/rect%3e%3ccircle r='49.58' cx='687.57' cy='508.63' fill='rgba(165%2c 165%2c 165%2c 0.2)'%3e%3c/circle%3e%3ccircle r='54.075' cx='467.11' cy='428.15' fill='rgba(165%2c 165%2c 165%2c 0.2)'%3e%3c/circle%3e%3ccircle r='30.59' cx='875.32' cy='170.83' fill='rgba(165%2c 165%2c 165%2c 0.2)'%3e%3c/circle%3e%3ccircle r='52.86' cx='493.44' cy='551.33' fill='rgba(165%2c 165%2c 165%2c 0.2)'%3e%3c/circle%3e%3ccircle r='34.2' cx='1050.13' cy='241.62' fill='rgba(165%2c 165%2c 165%2c 0.2)'%3e%3c/circle%3e%3ccircle r='44.585' cx='109.17' cy='399.71' fill='rgba(165%2c 165%2c 165%2c 0.2)'%3e%3c/circle%3e%3ccircle r='14.905' cx='1203.11' cy='184.96' fill='rgba(165%2c 165%2c 165%2c 0.2)'%3e%3c/circle%3e%3ccircle r='25.68' cx='1381.48' cy='432.47' fill='rgba(165%2c 165%2c 165%2c 0.2)'%3e%3c/circle%3e%3ccircle r='20.28' cx='1419.38' cy='256.86' fill='rgba(165%2c 165%2c 165%2c 0.2)'%3e%3c/circle%3e%3ccircle r='54.185' cx='716.05' cy='140.14' fill='rgba(165%2c 165%2c 165%2c 0.2)'%3e%3c/circle%3e%3ccircle r='41.21' cx='398.09' cy='394.12' fill='rgba(165%2c 165%2c 165%2c 0.2)'%3e%3c/circle%3e%3ccircle r='21.045' cx='439.92' cy='372.16' fill='rgba(165%2c 165%2c 165%2c 0.2)'%3e%3c/circle%3e%3ccircle r='24.245' cx='1010.99' cy='25.14' fill='rgba(165%2c 165%2c 165%2c 0.2)'%3e%3c/circle%3e%3ccircle r='25.005' cx='21.7' cy='39.53' fill='rgba(165%2c 165%2c 165%2c 0.2)'%3e%3c/circle%3e%3ccircle r='54.475' cx='676.99' cy='25.06' fill='rgba(165%2c 165%2c 165%2c 0.2)'%3e%3c/circle%3e%3c/g%3e%3cdefs%3e%3cclipPath id='SvgjsClipPath1204'%3e%3crect width='1440' height='560' x='0' y='0'%3e%3c/rect%3e%3c/clipPath%3e%3c/defs%3e%3c/svg%3e");
+}
+
+section {
+    padding: 3rem 1rem;
+    text-align: center;
+    max-width: 800px;
+    margin: auto;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea, button {
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color:rgba(255, 102, 68, 1);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgba(255, 102, 68, 1);
+}
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+
+
+
+    
+    .nav-menu ul {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        background-color:rgba(0, 0, 0, 0.2);
+        backdrop-filter:blur(10px);
+        position: absolute;
+        top: 100%;
+        left: 0;
+        padding: 1rem 0;
+        z-index: 999;
+        border-radius: 10%;
+    }
+
+    .nav-menu.active ul {
+        display: flex;
+        
+    }
+
+    .menu-toggle {
+        display: block;
+
+    }
+
+    .background-title h1 {
+        font-size: 2.2rem;
+    }
+    
+    .background-title p {
+        font-size: 1rem;
+    }
+
+    #about-us .content-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    #about-us .content-container::after {
+        display: none;
+    }
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(250px, 1fr)); /* Three columns per row */
+    gap: 1.5rem; /* Space between items */
+    max-width: 1200px; /* Limit gallery width */
+    margin: 0 auto; /* Center horizontally */
+    padding: 1rem; /* Padding to avoid touching edges */
+    place-items: center; /* Center content within grid cells */
+}
+
+.gallery-item {
+    text-align: center; /* Center text and image */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Ensure inner content is centered */
+}
+
+.gallery-item img {
+    width: 100%; /* Ensure images fill their grid cell */
+    height: auto; /* Maintain aspect ratio */
+    border-radius: 12px; /* Add rounded corners */
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.15); /* Slight shadow for effect */
+}
+
+/* Responsive Gallery */
+@media (max-width: 1024px) {
+    .gallery-container {
+        grid-template-columns: repeat(3, minmax(250px, 1fr)); /* Three columns for tablets */
+    }
+}
+
+@media (max-width: 768px) {
+    .gallery-container {
+        grid-template-columns: repeat(2, minmax(250px, 1fr)); /* Two columns for smaller devices */
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery-container {
+        grid-template-columns: 1fr; /* Single column for mobile */
+    }
+}
+
+
+
+
+
+.team {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+.team-member {
+    flex: 1 1 calc(33.333% - 2rem);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+    background: white;
+    max-width: 300px;
+    margin: 0.5rem;
+}
+.team-member img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.team-member h3 {
+    margin: 0.5rem;
+    font-size: 1.2rem;
+    color: rgba(29, 40, 64, 1);
+}
+.team-member p {
+    font-size: 0.9rem;
+    color: #555;
+    margin: 0.5rem;
+}
+
+@media (max-width: 768px) {
+    .team-member {
+        flex: 1 1 calc(50% - 1rem);
+    }
+}
+@media (max-width: 500px) {
+    .team-member {
+        flex: 1 1 100%;
+    }
+}
+
+/* Layout for the two columns */
+.image-columns {
+ /* Creates two equal-width columns */
+    gap: 20px;                      /* Adds space between the columns */
+    max-width: 1200px;               /* Limits the maximum width of the grid */
+    margin: 0 auto;                  /* Centers the grid */
+    padding: 20px;                   /* Adds padding around the grid */
+  }
+  
+
+  
+  .image {
+    width: 100%;         /* Makes the images take up the full width of the column */
+    height: auto;        /* Maintains the aspect ratio */
+    border-radius: 8px;  /* Optional: Adds rounded corners to the images */
+  }
+  
+  .heading {
+    font-size: 1.5em;    /* Sets the font size of the heading */
+    margin-top: 10px;    /* Adds space between the image and the heading */
+    color: rgba(29, 40, 64, 1);         /* Sets a dark color for the heading */
+  }
+  
+  .paragraph {
+    font-size: 1em;      /* Sets the font size of the paragraph */
+    margin-top: 10px;    /* Adds space between the heading and the paragraph */
+    color: rgba(29, 40, 64, 1);         /* Sets a lighter color for the paragraph */
+    line-height: 1.6;    /* Adjusts the line height for better readability */
+  }
+
+  /* Two-column layout */
+.contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin: 2rem auto;
+    max-width: 1200px;
+}
+
+.contact-form-container {
+    flex: 1;
+    min-width: 300px;
+}
+
+.contact-image-container {
+    flex: 1;
+    min-width: 300px;
+    position: relative;
+    height: 100%;
+    background-image: url('ant-rozetsky-SLIFI67jv5k-unsplash.jpg'); /* Replace 'your-image.jpg' with your image path */
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.contact-image-container .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 165, 0, 0.6); /* Orange filter */
+    color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    text-align: center;
+}
+
+.contact-image-container .overlay h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.contact-image-container .overlay p {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* Contact Form Styles */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contact-form label {
+    font-weight: bold;
+    text-align: left;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.contact-form button {
+    background-color:rgba(255, 102, 68, 1);
+    color: white;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.contact-form button:hover {
+    background-color:rgba(255, 102, 68, 1);
+}
+
+footer {
+    background-color: rgba(29, 40, 64, 1); /* Dark blue */
+    color: white;
+    padding: 2rem;
+    margin-top: 2rem;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: space-evenly; /* Ensures even spacing */
+    max-width: 1200px;
+    margin: auto;
+    align-items: flex-start;
+}
+
+.footer-address, 
+.footer-map {
+    flex: 1; /* Ensures equal width */
+    min-width: 250px;
+    text-align: center; /* Aligns content for consistency */
+}
+
+.footer-logo {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.footer-logo img {
+    max-width: 150px;
+}
+
+
+.footer-address h3 {
+    font-size: 1.5rem;
+    color: rgba(255, 102, 68, 1); /* Orange color */
+    margin-bottom: 1rem;
+}
+
+.footer-address p {
+    margin: 0.5rem 0;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+
+
+.footer-map h3 {
+    font-size: 1.5rem;
+    color: rgba(255, 102, 68, 1); /* Orange color */
+    margin-bottom: 1rem;
+}
+
+iframe {
+    border-radius: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-logo img {
+        margin-bottom: 1rem;
+    }
+}
+
+  /* General styles for the contact section */
+.contact-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+/* Left Column: Contact Form */
+.contact-form-container {
+    flex: 1;
+    max-width: 48%; /* Ensures the form takes up half the space */
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.contact-form-container h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    margin-bottom: 5px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    margin-bottom: 15px;
+    padding: 10px;
+    font-size: 1rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.contact-form button {
+    padding: 10px 15px;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+/* Right Column: Image */
+.image-container {
+    flex: 1;
+    max-width: 90%; /* Ensures the image takes up half the space */
+    text-align: center;
+    padding: 20px;
+    height: 100%;
+}
+
+.image-container img {
+    width: 110%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.text-container {
+    margin-bottom: 1rem;
+    height: 80%;
+    width: 90%;
+}
+
+.image-heading {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.subheading {
+    font-size: 1.1rem;
+    color: whitesmoke;
+}
+
+/* Mobile View Adjustment (Less than 768px screen width) */
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column; /* Stack the form and image vertically */
+        align-items: center; /* Center them horizontally */
+    }
+
+    .contact-form-container,
+    .image-container {
+        max-width: 90%; /* Reduce the width for mobile view */
+        height: 350px;
+    }
+
+    .image-container {
+        margin-top: 20px; /* Add space between the form and image */
+    }
+}
+
+/* Container holding the image and the text */
+.container {
+    position: relative;
+  }sg
+  
+  /* Bottom right text */
+  .text-block {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    background-color: black;
+    color: white;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+
+  .gallery-item img {
+    width: 100%; /* Ensures images fill their grid cell */
+    height: auto; /* Maintains aspect ratio */
+    border-radius: 12px; /* Adds rounded corners */
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.15); /* Adds a shadow for depth */
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out; /* Smooth animation on hover */
+}
+
+/* Hover Effect */
+.gallery-item img:hover {
+    transform: scale(1.1); /* Zoom in on hover */
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.25); /* Increase shadow intensity */
+}
+  
+/* Section Background */
+#image-container-section {
+    background-color: #f4f4f4; /* Light tray background */
+    padding: 3rem 1rem; /* Space around content */
+}
+
+/* Container Styling */
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columns */
+    gap: 2rem; /* Space between columns */
+    max-width: 1200px;
+    margin: 0 auto; /* Center container */
+    text-align: center; /* Center text inside columns */
+}
+
+/* Column Styling */
+.column {
+    background: white; /* White card background */
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+/* Image Styling */
+.column img {
+    width: 100%;
+    height: au;
+    border-radius: 8px; /* Rounded corners */
+    margin-bottom: 1rem;
+    transition: transform 0.3s ease-in-out; /* Smooth zoom effect */
+}
+
+/* Heading and Paragraph */
+.column h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.column p {
+    font-size: 1rem;
+    color: #666; /* Gray text color */
+}
+
+/* Hover Effect */
+.column:hover {
+    transform: translateY(-5px); /* Slight lift */
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2); /* Enhance shadow */
+}
+
+.column img:hover {
+    transform: scale(1.05); /* Slight zoom on hover */
+}
+
+/* Media Query for Mobile Screens */
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr; /* Single column layout */
+        text-align: center; /* Center content */
+    }
+
+    .column {
+        margin: 0 auto; /* Center each column in the container */
+        width: 90%; /* Adjust width for better spacing on smaller screens */
+    }
+
+    .column img {
+        max-width: 100%; /* Ensure images fit within the container */
+        height: auto; /* Maintain aspect ratio */
+    }
+}
+
+/* Section Styling */
+.two-column-layout {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem; /* Space between rows */
+}
+
+/* Row Styling */
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Two equal columns */
+    align-items: center;
+    gap: 1.5rem;
+}
+
+/* Column Styling */
+.column {
+    padding: 1rem;
+}
+
+/* Image Column */
+.column.image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Text Column */
+.column.text h3 {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+.column.text p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .row {
+        grid-template-columns: 1fr; /* Switch to single-column layout */
+        text-align: center;
+    }
+
+    .column.image img {
+        margin: 0 auto;
+    }
+}
+
+/* Style for the section with three columns */
+.three-column-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Creates 3 equal columns */
+    gap: 20px; /* Space between the columns */
+    padding: 20px;
+}
+
+/* Style for each individual column */
+.column {
+    background-color: #f4f4f4; /* Light background color for each column */
+    padding: 15px;
+    border-radius: 8px; /* Optional: rounded corners */
+}
+
+
+
+/* Optional: Adjust the text for better readability */
+.column p {
+    font-size: 1rem;
+    line-height: 1.5;
+}
